@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Group Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263449;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #142b4a;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #18a999;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #18a999;
+}
+
+/* HOME */
+.hero {
+    background: linear-gradient(120deg, #142b4a, #176f78);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #18a999;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #128d81;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #142b4a;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.description {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #65748a;
+}
+
+/* GROUP MEMBERS */
+.members {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.member-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.member-avatar {
+    width: 85px;
+    height: 85px;
+    background: #dff5f1;
+    color: #117d73;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.member-card h3 {
+    color: #142b4a;
+}
+
+.member-card p {
+    color: #65748a;
+}
+
+/* ABOUT */
+.about {
+    background: white;
+}
+
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-box p {
+    color: #65748a;
+}
+
+/* COURSEWORK */
+#coursework {
+    background: #eef3f8;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 16px;
+    border: 1px solid #dce5ef;
+    text-align: left;
+}
+
+th {
+    background: #142b4a;
+    color: white;
+}
+
+.status {
+    color: #128d81;
+    font-weight: bold;
+}
+
+/* PROJECT SHOWCASE */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.project-card h3 {
+    color: #142b4a;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #65748a;
+}
+
+.tag {
+    display: inline-block;
+    background: #e0f5f1;
+    color: #117d73;
+    padding: 5px 10px;
+    margin-top: 12px;
+    margin-right: 5px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* CONTACT */
+#contact {
+    background: #eef3f8;
+}
+
+.contact-form {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #142b4a;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd6e0;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #18a999;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #128d81;
+}
+
+/* FOOTER */
+footer {
+    background: #142b4a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .members,
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Group <span>2</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#members">Members</a>
+        <a href="#about">About</a>
+        <a href="#coursework">Coursework</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <h1>Welcome to Our Group 2 Portfolio</h1>
+
+    <p>
+        Showcasing our skills, academic achievements,
+        laboratory activities, and projects.
+    </p>
+
+    <a href="#members" class="btn">Meet Our Groupmates</a>
+</section>
+
+<!-- GROUP MEMBERS -->
+<section id="members">
+
+    <h2 class="section-title">Our Group Members</h2>
+
+    <p class="description">
+        Meet the six members of our Information Technology group.
+        Together, we learn, create, and innovate.
+    </p>
+
+    <div class="members">
+
+        <div class="member-card">
+            <div class="member-avatar">M1</div>
+            <h3>Christian G. Piamonte</h3>
+            <p>Member</p>
+        </div>
+
+        <div class="member-card">
+            <div class="member-avatar">M2</div>
+            <h3>Harrys Alquiros</h3>
+            <p>Member</p>
+        </div>
+
+        <div class="member-card">
+            <div class="member-avatar">M3</div>
+            <h3>Andrei Lambit Sanches</h3>
+            <p>Member</p>
+        </div>
+
+        <div class="member-card">
+            <div class="member-avatar">M4</div>
+            <h3>Marky Aguilar</h3>
+            <p>Member</p>
+        </div>
+
+        <div class="member-card">
+            <div class="member-avatar">M5</div>
+            <h3>Kyle Napili</h3>
+            <p>Member</p>
+        </div>
+
+        <div class="member-card">
+            <div class="member-avatar">M6</div>
+            <h3>Laica Meera Roxas</h3>
+            <p>Member</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="about-box">
+
+        <h2 class="section-title">About Our Group</h2>
+
+        <p>
+            We are a group of Information Technology students
+            who are passionate about learning technology,
+            programming, and web development.
+
+            This website serves as our academic portfolio
+            where we showcase our laboratory activities,
+            skills, projects, and achievements in COMP001.
+        </p>
+
+    </div>
+</section>
+
+<!-- COURSEWORK -->
+<section id="coursework">
+
+    <h2 class="section-title">
+        COMP001 Laboratory Coursework
+    </h2>
+
+    <p class="description">
+        Our weekly laboratory activities and learning outputs.
+    </p>
+
+    <div class="table-container">
+
+        <table>
+            <tr>
+                <th>Week</th>
+                <th>Topic / Activity</th>
+                <th>Learning Output</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>HTML5 Structure</td>
+                <td>Created a webpage using HTML.</td>
+                <td class="status">Completed</td>
+            </tr>
+
+            <tr>
+                <td>11</td>
+                <td>HTML Forms and Tables</td>
+                <td>Created forms and tables.</td>
+                <td class="status">Completed</td>
+            </tr>
+
+            <tr>
+                <td>12</td>
+                <td>CSS Styling</td>
+                <td>Designed a webpage using CSS.</td>
+                <td class="status">Completed</td>
+            </tr>
+
+            <tr>
+                <td>13</td>
+                <td>Responsive Web Design</td>
+                <td>Created a mobile-friendly website.</td>
+                <td class="status">Completed</td>
+            </tr>
+        </table>
+
+    </div>
+</section>
+
+<!-- PROJECT SHOWCASE -->
+<section id="showcase">
+
+    <h2 class="section-title">Demo Showcase</h2>
+
+    <p class="description">
+        Here are some of our sample projects and activities.
+    </p>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>01. Personal Portfolio</h3>
+            <p>
+                A website that presents personal information,
+                skills, and academic achievements.
+            </p>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS</span>
+        </div>
+
+        <div class="project-card">
+            <h3>02. Quiz Application</h3>
+            <p>
+                A simple question-and-answer application
+                for educational purposes.
+            </p>
+            <span class="tag">Programming</span>
+            <span class="tag">Logic</span>
+        </div>
+
+        <div class="project-card">
+            <h3>03. Web Design</h3>
+            <p>
+                A responsive website designed for desktop
+                and mobile devices.
+            </p>
+            <span class="tag">Web Development</span>
+            <span class="tag">Responsive</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <h2 class="section-title">
+        Internship / Project Inquiry
+    </h2>
+
+    <p class="description">
+        Contact our group for project collaboration
+        and internship inquiries.
+    </p>
+
+    <form class="contact-form" action="#" method="post">
+
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="inquiry">Inquiry Type</label>
+
+            <select id="inquiry" required>
+                <option value="">Select inquiry</option>
+                <option>Internship Opportunity</option>
+                <option>Project Collaboration</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Write your message..."
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit">Submit Inquiry</button>
+
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p> COMP001 Final Project</p>
+    <p>Designed by Our Group</p>
+</footer>
+
+</body>
+</html>
